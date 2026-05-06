@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+
+/* Container for the scrollable list */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 2px; /* Thinner scrollbar */
+}
+
+/* The background track */
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #0f172a; /* matches slate-950 */
+}
+
+/* The draggable handle */
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #475569; /* matches slate-600 */
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6; /* matches blue-500 */
+}
+
+/* For Firefox support */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #475569 #0f172a;
+}
